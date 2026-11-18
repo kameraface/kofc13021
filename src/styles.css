@@ -32,5 +32,5 @@ h1{font-family:var(--serif);font-size:42px;font-weight:600;color:var(--navy);mar
 .gcal-body{min-width:0}.gcal-name{color:#3C4043;font-size:15px;font-weight:500}.gcal-name a{color:inherit;text-decoration:none}.gcal-meta{color:#70757A;font-size:13px;margin-top:4px}
 .sample-chip{margin-left:8px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#7A5F24;border:1px solid #E5D9B8;background:#FFF9E6;padding:2px 5px;border-radius:3px;vertical-align:2px}
 .gcal-footer{background:#F8F9FA;padding:10px 14px;color:#70757A;font-size:11px}.gcal-footer-right{color:#1A73E8;font-weight:500}
-.gcal-empty,.gcal-setup{padding:14px;font-size:13px;color:#70757A}.gcal-setup{border-top:1px solid var(--line);background:#FFF9E6;margin:0;line-height:1.5}
+.gcal-embed{display:block;width:100%;height:520px;border:0;border-top:1px solid var(--line);background:#fff}
 @media(max-width:760px){.content{padding:28px 20px 40px}.events-projects{flex-direction:column}.council-header{align-items:flex-start}h1{font-size:30px}.emblem{width:64px;height:64px}.get-involved{flex-direction:column;align-items:flex-start}.gcal-tabs .gcal-tab:first-child,.gcal-tabs .gcal-tab:nth-child(2){display:none}}
