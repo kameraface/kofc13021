@@ -1,5 +1,5 @@
 import GoogleCalendarAgenda from "./components/GoogleCalendarAgenda";
-import { council, intro, programLeaders, projects, video } from "./data/content";
+import { council, intro, projects, video } from "./data/content";
 
 export default function App() {
   return (
@@ -20,7 +20,7 @@ export default function App() {
           {council.boardPdfUrl
             ? <a className="gold-link" href={council.boardPdfUrl} target="_blank" rel="noreferrer">▤ View current board, 2026–2027 (PDF)</a>
             : <span className="gold-link" aria-disabled="true">▤ [LINK] View current board (PDF)</span>}
-          <p className="facts">Grand Knight {council.grandKnight.name} ({council.grandKnight.term}). 2026–2027 program leaders: {programLeaders.map(p => `${p.role} ${p.name}`).join(" · ")}. Several program positions are still open — to help, write <a href={council.emailHref}>{council.email}</a>. Gifts straight to the council are generally not tax-deductible.</p>
+          <p className="facts">Grand Knight {council.grandKnight} · <a href={council.emailHref}>{council.email}</a></p>
         </section>
 
         <div className="events-projects">
