@@ -17,10 +17,10 @@ export default function App() {
         </div>
 
         <section className="card intro"><p>{intro}</p>
+          <p className="facts">Grand Knight {council.grandKnight} · <a href={council.emailHref}>{council.email}</a></p>
           {council.boardPdfUrl
             ? <a className="gold-link" href={council.boardPdfUrl} target="_blank" rel="noreferrer">▤ View current board, 2026–2027 (PDF)</a>
             : <span className="gold-link" aria-disabled="true">▤ [LINK] View current board (PDF)</span>}
-          <p className="facts">Grand Knight {council.grandKnight} · <a href={council.emailHref}>{council.email}</a></p>
         </section>
 
         <div className="events-projects">
