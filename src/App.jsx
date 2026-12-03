@@ -18,7 +18,7 @@ export default function App() {
 
         <section className="card intro"><p>{intro}</p>
           {council.boardPdfUrl
-            ? <a className="gold-link" href={council.boardPdfUrl} target="_blank" rel="noreferrer">▤ View current board (PDF)</a>
+            ? <a className="gold-link" href={council.boardPdfUrl} target="_blank" rel="noreferrer">▤ View current board, 2026–2027 (PDF)</a>
             : <span className="gold-link" aria-disabled="true">▤ [LINK] View current board (PDF)</span>}
           <p className="facts">Grand Knight {council.grandKnight.name}, {council.grandKnight.term} · Membership: {council.membership.name} — <a href={council.emailHref}>{council.email}</a>. {council.officersNote} Gifts straight to the council are generally not tax-deductible.</p>
         </section>

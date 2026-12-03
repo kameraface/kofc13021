@@ -10,7 +10,7 @@ export const council = {
   grandKnight: { role: "Grand Knight", name: "J.D. Munn", term: "July 2026–July 2028" },
   membership: { role: "Membership contact", name: "Evan Frazier", email: "kofc13021@gmail.com" },
   // Intentionally blank until council publishes them (Pen placeholders):
-  boardPdfUrl: "",
+  boardPdfUrl: `${import.meta.env.BASE_URL}officers-2026-2027.pdf`,
   interestFormUrl: "",
   charityYtd: "",
   officersNote: "Other officer seats and the charter roll are left blank until the council publishes them.",
