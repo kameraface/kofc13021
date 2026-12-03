@@ -8,13 +8,19 @@ export const council = {
   email: "kofc13021@gmail.com",
   emailHref: "mailto:kofc13021@gmail.com",
   grandKnight: { role: "Grand Knight", name: "J.D. Munn", term: "July 2026–July 2028" },
-  membership: { role: "Membership contact", name: "Evan Frazier", email: "kofc13021@gmail.com" },
-  // Intentionally blank until council publishes them (Pen placeholders):
   boardPdfUrl: `${import.meta.env.BASE_URL}officers-2026-2027.pdf`,
+  // Intentionally blank until council publishes them (Pen placeholders):
   interestFormUrl: "",
   charityYtd: "",
-  officersNote: "Other officer seats and the charter roll are left blank until the council publishes them.",
 };
+// Filled seats from the council's Officers 2026-2027 PDF; open seats are listed only in the PDF.
+export const programLeaders = [
+  { role: "Program Director", name: "George A. Robinson" },
+  { role: "Community Director", name: "Kenneth F. Mason" },
+  { role: "Family Director", name: "Berkeley W. Hawkins" },
+  { role: "Membership Director", name: "Nicholas Massie" },
+  { role: "Retention Chairman", name: "Thomas E. Johnson Jr." },
+];
 export const intro = "The Knights of Columbus is a fraternal group of men engaged in prayer, charitable works and fellowship. They help out at parish events and often host hospitality after Mass on Sundays.";
 export const projects = [
   "Sunday hospitality after Mass (confirmed on parish site)",
