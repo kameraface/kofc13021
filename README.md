@@ -14,7 +14,7 @@ Not found in this project, so samples (marked **Sample**) show until connected:
 Calendar `kofc13021@gmail.com` was made public Nov 18, 2026 ("See all event details"; embed verified 200). The site embeds it in Agenda mode with Google chrome hidden, inside the Pen calendar space — no API key needed. A restricted `VITE_GOOGLE_CALENDAR_API_KEY` is only needed if the council later wants native API-rendered rows instead of the embed.
 
 ## Confirmed facts
-Father Damen McCaddon Council 13021, Our Lady of Lourdes, 2200 S. Logan St., Denver, CO 80210 · 303.722.6861 · Grand Knight Nicholas Massie · kofc13021@gmail.com. The full 2026–2027 officer and program list is `public/officers-2026-2027.pdf` (names only — never publish the version with addresses/phones), linked as the board PDF; the page text under it shows only the Grand Knight and email. Charity YTD and the interest-form link remain Pen placeholders until supplied.
+Father Damen McCaddon Council 13021, Our Lady of Lourdes, 2200 S. Logan St., Denver, CO 80210 · 303.722.6861 · Grand Knight Nicholas Massie · kofc13021@gmail.com. The full 2026–2027 officer and program list is a names-only PDF on the council's Google Drive (https://drive.google.com/file/d/1ceW0DtzPpUzs-w1iS3FWDLNZZwyBVylB/view, shared "Anyone with the link"), linked as the board PDF — to update it, replace the file in Drive (Manage versions) so the link stays the same, and never share the version with addresses/phones; the page text under it shows only the Grand Knight and email. Charity YTD and the interest-form link remain Pen placeholders until supplied.
 
 ## Run
 ```bash

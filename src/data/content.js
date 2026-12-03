@@ -8,7 +8,7 @@ export const council = {
   email: "kofc13021@gmail.com",
   emailHref: "mailto:kofc13021@gmail.com",
   grandKnight: "Nicholas Massie",
-  boardPdfUrl: `${import.meta.env.BASE_URL}officers-2026-2027.pdf`,
+  boardPdfUrl: "https://drive.google.com/file/d/1ceW0DtzPpUzs-w1iS3FWDLNZZwyBVylB/view",
   // Intentionally blank until council publishes them (Pen placeholders):
   interestFormUrl: "",
   charityYtd: "",
