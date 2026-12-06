@@ -13,7 +13,7 @@ export const council = {
   interestFormUrl: "",
   charityYtd: "",
 };
-export const intro = "The Knights of Columbus is a fraternal group of men engaged in prayer, charitable works and fellowship. They help out at parish events and often host hospitality after Mass on Sundays.";
+export const intro = "The Knights of Columbus is a fraternal group of men engaged in prayer, charitable works and fellowship. They help out at parish events, engage in charitable works and fundraising, and often host hospitality after Mass on Sundays.";
 export const projects = [
   "Sunday hospitality after Mass (confirmed on parish site)",
   "Help at Lourdes parish events (confirmed on parish site)",
