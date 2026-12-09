@@ -37,7 +37,7 @@ export default function App() {
           <a className="gold-btn" href={council.interestFormUrl} target="_blank" rel="noreferrer">kofc.org/joinus →</a>
         </section>
 
-        <section className="breach"><h2>Into the Breach</h2><p className="muted">Embed the Knights of Columbus “Into the Breach” YouTube series (iframe on the live page).</p>
+        <section className="breach"><h2>Into the Breach</h2>
           <div className="video"><iframe src={video.embed} title="Into the Breach — YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen /></div>
           <a className="gold-link" href={video.watch} target="_blank" rel="noreferrer">Open trailer on YouTube</a>
         </section>
