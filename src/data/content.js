@@ -9,8 +9,8 @@ export const council = {
   emailHref: "mailto:kofc13021@gmail.com",
   grandKnight: "Nicholas Massie",
   boardPdfUrl: "https://drive.google.com/file/d/1ceW0DtzPpUzs-w1iS3FWDLNZZwyBVylB/view",
-  // Intentionally blank until council publishes them (Pen placeholders):
-  interestFormUrl: "",
+  // National membership form. Council number is entered on the form (no public pre-select URL).
+  interestFormUrl: "https://www.kofc.org/joinus",
   charityYtd: "",
 };
 export const intro = "The Knights of Columbus is a fraternal group of men engaged in prayer, charitable works and fellowship. They help out at parish events, engage in charitable works and fundraising, and often host hospitality after Mass on Sundays.";

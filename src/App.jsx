@@ -31,10 +31,8 @@ export default function App() {
           </section>
         </div>
 
-        <section className="get-involved"><div><h2>Get involved →</h2><p>Join the council or volunteer — open the interest form when ready.</p></div>
-          {council.interestFormUrl
-            ? <a className="gold-btn" href={council.interestFormUrl} target="_blank" rel="noreferrer">[LINK] Open interest form →</a>
-            : <span className="gold-btn" aria-disabled="true">[LINK] Open interest form →</span>}
+        <section className="get-involved"><div><h2>Get involved →</h2><p>Join this council on the Knights of Columbus form. When it asks for a local council, enter <strong>13021</strong>.</p></div>
+          <a className="gold-btn" href={council.interestFormUrl} target="_blank" rel="noreferrer">kofc.org/joinus →</a>
         </section>
 
         <section className="breach"><h2>Into the Breach</h2><p className="muted">Embed the Knights of Columbus “Into the Breach” YouTube series (iframe on the live page).</p>
