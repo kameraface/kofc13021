@@ -32,8 +32,9 @@ export default function App() {
         </div>
 
         <section className="get-involved">
-          <div><h2>Get involved →</h2><p>Join this council on the Knights of Columbus form.</p></div>
-          <p className="council-note">When it asks for a local council, enter <strong>13021</strong>.</p>
+          <div className="get-involved-copy"><h2>Get involved</h2><p>Join our council on the Knights of Columbus form.</p>
+            <p className="council-note">When it asks for a local council, enter <strong>13021</strong>.</p>
+          </div>
           <a className="gold-btn" href={council.interestFormUrl} target="_blank" rel="noreferrer">kofc.org/joinus →</a>
         </section>
 
